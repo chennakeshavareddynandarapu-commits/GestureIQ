@@ -43,8 +43,8 @@ A touchless presentation system for high-stakes corporate environments.
 
 - **Frontend**: React(Vite),Tailwind CSS,Framer Motion,Lucide Icons.
 - **Backend**: Node.js,Express,Socket.io(Real-time).
-- **Vision**: MediaPipe (21 hand landmark extraction), Sub-millisecond precision.
-- **Intelligence**: Custom DFA State Engine (JSON-Configurable).
+- **Vision**: MediaPipe(21 hand landmark extraction),Sub-millisecond precision.
+- **Intelligence**: Custom DFA State Engine(JSON-Configurable).
 
 ---
 
