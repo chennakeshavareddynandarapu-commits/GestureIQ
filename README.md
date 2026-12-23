@@ -8,7 +8,7 @@ Instead of reacting to single accidental gestures,GestureIQ validates **gesture 
 
 ## 🧠 The Core Engine: DFA Validation
 
-The breakthrough of GestureIQ is its internal **DFA (Deterministic Finite Automaton)** engine. Traditional gesture detection is often prone to false positives. By requiring a specific sequence of movements,the system achieves:
+The breakthrough of GestureIQ is its internal **DFA (Deterministic Finite Automaton)** engine. Traditional gesture detection is often prone to false positives. By requiring a specific sequence of movements, the system achieves:
 
 - **Zero False Triggers**: Accidental gestures cannot activate system protocols.
 - **Intent-Driven Interaction**: Only deliberate,ordered sequences reach the `ACCEPT` state.
