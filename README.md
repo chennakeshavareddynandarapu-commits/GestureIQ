@@ -2,16 +2,16 @@
 
 **GestureIQ** is a cutting-edge, full-stack AI platform that utilizes hand gesture recognition and **Deterministic Finite Automata (DFA)** to create a secure, intentional, and high-precision Human-Machine Interface (HMI). 
 
-Instead of reacting to single accidental gestures, GestureIQ validates **gesture sequences** to ensure user intent before triggering critical system actions.
+Instead of reacting to single accidental gestures,GestureIQ validates **gesture sequences** to ensure user intent before triggering critical system actions.
 
 ---
 
 ## 🧠 The Core Engine: DFA Validation
 
-The breakthrough of GestureIQ is its internal **DFA (Deterministic Finite Automaton)** engine. Traditional gesture detection is often prone to false positives. By requiring a specific sequence of movements, the system achieves:
+The breakthrough of GestureIQ is its internal **DFA (Deterministic Finite Automaton)** engine. Traditional gesture detection is often prone to false positives. By requiring a specific sequence of movements,the system achieves:
 
 - **Zero False Triggers**: Accidental gestures cannot activate system protocols.
-- **Intent-Driven Interaction**: Only deliberate, ordered sequences reach the `ACCEPT` state.
+- **Intent-Driven Interaction**: Only deliberate,ordered sequences reach the `ACCEPT` state.
 - **Robustness**: A reliable interface for high-stakes environments like Medical and Industrial zones.
 
 > [!TIP]
@@ -41,8 +41,8 @@ A touchless presentation system for high-stakes corporate environments.
 
 ## 🛠️ Technology Stack
 
-- **Frontend**: React (Vite), Tailwind CSS, Framer Motion, Lucide Icons.
-- **Backend**: Node.js, Express, Socket.io (Real-time).
+- **Frontend**: React(Vite),Tailwind CSS,Framer Motion,Lucide Icons.
+- **Backend**: Node.js,Express,Socket.io(Real-time).
 - **Vision**: MediaPipe (21 hand landmark extraction), Sub-millisecond precision.
 - **Intelligence**: Custom DFA State Engine (JSON-Configurable).
 
